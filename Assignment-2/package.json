@@ -1,0 +1,17 @@
+{
+  "name": "ai-interview-feedback-system",
+  "version": "1.0.0",
+  "description": "AI Interview Feedback System built with Express, LangChain, and @langchain/google",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.1.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "langchain": "^1.0.0"
+  }
+}
